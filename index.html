@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LFC — Letters From CEO</title>
+
+  <link rel="stylesheet" href="style.css" />
+  <link rel="shortcut icon" type="image/png" href="img/favicon.png" />
+</head>
+
+<body>
+
+  <!-- Full-screen background -->
+  <section class="hero" aria-hidden="true">
+    <img
+      src="img/drone.jpg"
+      alt=""
+      class="hero-bg"
+      onerror="this.src='https://images.unsplash.com/photo-1543857770-724574971ca3?q=80&w=1400&auto=format&fit=crop'"
+    />
+  </section>
+
+  <!-- Foreground content -->
+  <main class="lfc wrapper">
+
+    <!-- TOP-LEFT MASTHEAD + ARROW -->
+    <div class="blue-block">
+      <h3 class="small-so">LFC</h3>
+      <p class="sub-label">Letters From CEO</p>
+      <hr class="hr-small" />
+      <a href="#volumes" class="arrow-link" aria-label="Scroll to volumes">
+        <img src="img/ic-arrow-down.svg" alt="Arrow Down" class="arrow-icon" />
+      </a>
+    </div>
+
+    <!-- MAIN TITLE (SOLID) -->
+    <header class="lfc-header">
+
+      <h1 class="lfc-title">The Ten Pillars of<br/>Modern Power</h1>
+
+      <p class="lfc-intro">
+        The clearest signals come from the source. Letters From CEO decodes these signals to reveal how each company navigates the Ten Pillars of Modern Power.
+      </p>
+    </header>
+
+    <!-- VOLUMES -->
+    <section class="lfc-list" id="volumes" aria-label="Volumes">
+
+      <!-- VOLUME 1 -->
+      <article class="volume">
+        <div class="volume-rule" aria-hidden="true"></div>
+        <div class="volume-top">
+          <div class="volume-meta">
+            Volume 1 • The Military Industrial Complex
+            <span class="volume-pill">OUT SOON</span>
+          </div>
+        </div>
+
+        <h2 class="volume-line">
+          Where war becomes industry, and industry becomes deterrence.
+        </h2>
+
+        <div class="volume-logos" aria-label="Volume 1 companies">
+          <img src="img/lg-lockheed-martin.svg" alt="Lockheed Martin" />
+          <img src="img/lg-raytheon.svg" alt="Raytheon" />
+          <img src="img/lg-northrop-grumman.svg" alt="Northrop Grumman" />
+          <img src="img/lg-general-dynamics.svg" alt="General Dynamics" />
+          <img src="img/lg-bae-systems.svg" alt="BAE Systems" />
+        </div>
+      </article>
+
+      <!-- VOLUME 2 -->
+      <article class="volume">
+        <div class="volume-rule" aria-hidden="true"></div>
+        <div class="volume-top">
+          <div class="volume-meta">Volume 2 • Semiconductor (Chip)</div>
+        </div>
+        <h2 class="volume-line">Where silicon decides who gets the future.</h2>
+      </article>
+
+      <!-- VOLUME 3 -->
+      <article class="volume">
+        <div class="volume-rule" aria-hidden="true"></div>
+        <div class="volume-top">
+          <div class="volume-meta">Volume 3 • Energy</div>
+        </div>
+        <h2 class="volume-line">Where civilisation runs, stalls, or collapses.</h2>
+      </article>
+
+      <!-- VOLUME 4 -->
+      <article class="volume">
+        <div class="volume-rule" aria-hidden="true"></div>
+        <div class="volume-top">
+          <div class="volume-meta">Volume 4 • Aerospace</div>
+        </div>
+        <h2 class="volume-line">Where altitude becomes advantage.</h2>
+      </article>
+
+      <!-- VOLUME 5 -->
+      <article class="volume">
+        <div class="volume-rule" aria-hidden="true"></div>
+        <div class="volume-top">
+          <div class="volume-meta">Volume 5 • Pharmaceutical</div>
+        </div>
+        <h2 class="volume-line">Where health, profit, and policy quietly negotiate.</h2>
+      </article>
+
+      <!-- VOLUME 6 -->
+      <article class="volume">
+        <div class="volume-rule" aria-hidden="true"></div>
+        <div class="volume-top">
+          <div class="volume-meta">Volume 6 • Gold</div>
+        </div>
+        <h2 class="volume-line">Where trust goes when institutions wobble.</h2>
+      </article>
+
+      <!-- VOLUME 7 -->
+      <article class="volume">
+        <div class="volume-rule" aria-hidden="true"></div>
+        <div class="volume-top">
+          <div class="volume-meta">Volume 7 • Finance</div>
+        </div>
+        <h2 class="volume-line">Where leverage masquerades as stability.</h2>
+      </article>
+
+      <!-- VOLUME 8 -->
+      <article class="volume">
+        <div class="volume-rule" aria-hidden="true"></div>
+        <div class="volume-top">
+          <div class="volume-meta">Volume 8 • Food</div>
+        </div>
+        <h2 class="volume-line">Where survival scales.</h2>
+      </article>
+
+      <!-- VOLUME 9 -->
+      <article class="volume">
+        <div class="volume-rule" aria-hidden="true"></div>
+        <div class="volume-top">
+          <div class="volume-meta">Volume 9 • Data &amp; Surveillance</div>
+        </div>
+        <h2 class="volume-line">Where visibility becomes control.</h2>
+      </article>
+
+      <!-- VOLUME 10 -->
+      <article class="volume">
+        <div class="volume-rule" aria-hidden="true"></div>
+        <div class="volume-top">
+          <div class="volume-meta">Volume 10 • Infrastructure</div>
+        </div>
+        <h2 class="volume-line">Where everything else either holds — or fails.</h2>
+      </article>
+
+    </section>
+
+    <footer class="so-footer">
+      <a href="https://rhentap.com/" target="_blank" rel="noopener noreferrer" class="footer-logo-link">
+        <img src="img/trifecta.svg" alt="rhentap logo" class="footer-logo" />
+      </a>
+      <div class="footer-text">Din Amri for rhentap • Built in Manchester</div>
+    </footer>
+
+  </main>
+
+  <!-- SCROLL DIMMING LOGIC -->
+  <script>
+    document.addEventListener('scroll', () => {
+      const hero = document.querySelector('.hero-bg');
+      const maxFade = 0.6;
+      const minFade = 0.25;
+
+      const scrollRange = 400;
+      const scrolled = Math.min(window.scrollY, scrollRange);
+
+      const newOpacity = maxFade - (scrolled / scrollRange) * (maxFade - minFade);
+      if (hero) hero.style.opacity = newOpacity;
+    });
+  </script>
+
+</body>
+</html>

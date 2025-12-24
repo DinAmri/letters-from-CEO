@@ -1,0 +1,264 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;0,700&display=swap');
+
+/* ------------------------------
+   RESET & GLOBAL
+--------------------------------*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #000;
+  color: #fff;
+  font-family: 'IBM Plex Mono', monospace;
+}
+
+.wrapper {
+  width: 1028px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 2; /* keep content above hero */
+}
+
+[id] {
+  scroll-margin-top: 120px;
+}
+
+/* ------------------------------
+   HERO / BACKGROUND
+--------------------------------*/
+.hero {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+}
+
+.hero-bg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.6;
+  background-color: #111;
+}
+
+/* ------------------------------
+   TOP-LEFT MASTHEAD (blue-block)
+--------------------------------*/
+.blue-block {
+  padding: 60px 0 20px;
+  position: relative;
+  z-index: 5;
+}
+
+.small-so {
+  font-size: 32px;
+  font-weight: 400;
+}
+
+.sub-label {
+  font-size: 18px;
+}
+
+.hr-small {
+  width: 30px;
+  border: none;
+  border-bottom: 1px solid #fff;
+  margin: 10px 0 14px;
+}
+
+.arrow-link {
+  display: inline-block;
+  text-decoration: none;
+  color: inherit;
+}
+
+.arrow-icon {
+  width: 32px;
+  filter: brightness(0) invert(1);
+  margin: 10px 0 14px;
+}
+
+/* ------------------------------
+   HEADER / MAIN TITLE
+--------------------------------*/
+.lfc-header {
+  margin-top: 120px; /* this recreates your previous spacing */
+}
+
+.lfc-main-label {
+  font-size: 14px;
+  opacity: 0.7;
+  margin-bottom: 10px;
+}
+
+.lfc-title {
+  font-size: 80px;
+  font-weight: 700;
+  line-height: 1.1;
+  margin-bottom: 20px;
+}
+
+.lfc-intro {
+  font-size: 18px;
+  line-height: 1.6;
+  max-width: 1000px;
+}
+
+/* ------------------------------
+   VOLUMES LIST
+--------------------------------*/
+.lfc-list {
+  margin-top: 80px;
+}
+
+.volume {
+  margin-top: 48px;
+}
+
+/* meta row */
+.volume-top {
+  display: block; /* pill belongs inline with the meta */
+}
+
+.volume-meta {
+  font-size: 16px;
+  opacity: 0.75;
+
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* OUT SOON pill */
+.volume-pill {
+  font-size: 12px;
+  padding: 4px 8px;
+  background: #2609FA;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  opacity: 0.95;
+}
+
+/* Divider line */
+.volume-rule {
+  width: 100%;
+  height: 1px;
+  background: #fff;
+  opacity: 0.25;
+  margin: 16px 0;
+}
+
+/* Main declarative line */
+.volume-line {
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.25;
+  margin: 10px 0 20px;
+}
+
+/* Logos row (Volume 1) */
+.volume-logos {
+  display: flex;
+  align-items: center;
+  gap: 22px;          /* more editorial spacing */
+  margin: 16px 0 6px;
+}
+
+.volume-logos img {
+  height: 45px;
+  opacity: 0.85;
+}
+
+/* ------------------------------
+   FOOTER
+--------------------------------*/
+.so-footer {
+  margin-top: 120px;
+  padding: 40px 0 60px;
+  font-size: 14px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  text-align: center;
+  opacity: 0.7;
+}
+
+.footer-logo-link {
+  display: inline-block;
+  text-decoration: none;
+}
+
+.footer-logo {
+  width: 80px;
+  height: 80px;
+  display: block;
+  margin: 0 auto 1.5rem auto;
+  opacity: 0.9;
+  transition: opacity 0.2s ease;
+}
+
+.footer-logo-link:hover .footer-logo {
+  opacity: 1;
+}
+
+/* ------------------------------
+   MOBILE RESPONSIVE
+--------------------------------*/
+@media (max-width: 768px) {
+  .wrapper {
+    width: 100%;
+    padding: 0 20px;
+  }
+
+  .blue-block {
+    padding-top: 40px;
+    padding-bottom: 10px;
+  }
+
+  .lfc-header {
+    margin-top: 60px;
+  }
+
+  .lfc-title {
+    font-size: 32px;
+    line-height: 1.15;
+  }
+
+  .lfc-intro {
+    font-size: 16px;
+  }
+
+  .volume-line {
+    font-size: 22px;
+    line-height: 1.25;
+  }
+
+  .volume-logos {
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+
+  .volume-logos img {
+    height: 20px;
+  }
+
+    /* make defence logos feel intentional on mobile */
+    .volume-logos {
+      gap: 24px;
+      margin-top: 24px;
+    }
+  
+    .volume-logos img {
+      height: 36px;          /* was ~20px */
+      max-width: 100%;
+      opacity: 0.95;
+    }
+  
+    /* optional: let them breathe into two rows nicely */
+    .volume-logos {
+      flex-wrap: wrap;
+    }
+
+  
+}
